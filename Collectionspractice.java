@@ -1,0 +1,79 @@
+// import java.util.Iterator;
+// import java.util.LinkedList;
+
+// public class Collectionspractice {
+//     public static void main(String[] args) {
+//         LinkedList<Integer> list = new LinkedList<>();
+//         list.add(10);
+//         list.add(20);
+//         list.add(30);
+//         list.add(1, 15);
+//         Iterator<Integer> it = list.iterator();
+//         for(int num: list){
+//             System.out.println(num);
+//         }   
+//     }
+// }
+
+// import java.util.HashSet;
+
+// public class Collectionspractice{
+//     public static void main(String[] args) {
+//         HashSet<Integer> set = new HashSet<>();
+//         set.add(1);
+//         set.add(2);
+//         set.add(3);
+//         set.add(2); // Duplicate, will not be added
+//         set.add(4);
+//         System.out.println(set); // Output may be in any order
+//     }
+// }
+
+// import java.util.HashMap;
+
+// public class Collectionspractice{
+//     public static void main(String[] args) {
+//         HashMap<Integer, String> map = new HashMap<>();
+//         map.put(101, "Alice");
+//         map.put(102, "Bob");
+//         map.put(103, "Charlie");
+//         System.out.println(map);
+//         System.out.println("value of the key 102: " + map.get(102));
+//         System.out.println("KEy 104 is "+map.containsKey(104));
+        
+//     }
+// }
+
+// import java.util.ArrayList;
+// import java.util.Collections;
+
+// public class Collectionspractice{
+//     public static void main(String[] args) {
+//         ArrayList<String> list = new ArrayList<>();
+//         list.add("Orange");
+//         list.add("Grape");
+//         list.add("Apple");
+//         System.out.println(list);
+//         Collections.sort(list);
+//         System.out.println(list);
+//     }
+// }
+
+import java.util.HashMap;
+import java.util.Iterator;
+
+public class Collectionspractice{
+    public static void main(String[] args) {
+        HashMap<String, Integer> map = new HashMap<>();
+        map.put("Math", 90);
+        map.put("Science", 85);
+        map.put("English", 88);
+        System.out.println("Original Map: " + map);
+        Iterator<String> it = map.keySet().iterator();
+        while(it.hasNext()){
+            String key = it.next();
+            Integer value = map.get(key);
+            System.out.println(key + ": " + value);
+    }
+}
+}
