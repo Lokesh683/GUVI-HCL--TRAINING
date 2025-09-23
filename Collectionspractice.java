@@ -93,19 +93,50 @@
 //     }
 // }
 
-import java.util.ArrayList;
-import java.util.Collections;
+// import java.util.ArrayList;
+// import java.util.Collections;
+
+// public class Collectionspractice{
+//     public static void main(String[] args) {
+//         ArrayList<Integer> list = new ArrayList<>();
+//         list.add(10);
+//         list.add(20);   
+//         list.add (30);
+//         list.add(40);
+//         list.add(50);
+//         System.out.println("Original List: " + list);
+//         System.out.println(Collections.binarySearch(list, 30));
+//         System.out.println(Collections.binarySearch(list, 25));  
+//       }
+// }
+
+// import java.util.LinkedList;
+// import java.util.Queue;
+
+// public class Collectionspractice{
+//     public static void main(String[] args) {
+//        Queue<String>number = new LinkedList<>();
+//        number.offer("TASK 1");
+//          number.offer("TASK 2");
+//          number.offer("TASK 3");
+//          number.offer("TASK 4");
+//          while (!number.isEmpty()) {
+//             System.out.println("My " + number.poll());
+//          }
+//     }
+// }
+
+import java.util.PriorityQueue;
 
 public class Collectionspractice{
     public static void main(String[] args) {
-        ArrayList<Integer> list = new ArrayList<>();
-        list.add(10);
-        list.add(20);   
-        list.add (30);
-        list.add(40);
-        list.add(50);
-        System.out.println("Original List: " + list);
-        System.out.println(Collections.binarySearch(list, 30));
-        System.out.println(Collections.binarySearch(list, 25));  
-      }
+        PriorityQueue<Integer> pq = new PriorityQueue<>();
+        pq.add(5);
+        pq.add(2);     
+        pq.add (8);
+        pq.add(1);
+        System.out.println(pq);
+        pq.poll();
+        System.out.println(pq);
+    }
 }
