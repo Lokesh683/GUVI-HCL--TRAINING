@@ -59,21 +59,53 @@
 //     }
 // }
 
-import java.util.HashMap;
-import java.util.Iterator;
+// import java.util.HashMap;
+// import java.util.Iterator;
+
+// public class Collectionspractice{
+//     public static void main(String[] args) {
+//         HashMap<String, Integer> map = new HashMap<>();
+//         map.put("Math", 90);
+//         map.put("Science", 85);
+//         map.put("English", 88);
+//         System.out.println("Original Map: " + map);
+//         Iterator<String> it = map.keySet().iterator();
+//         while(it.hasNext()){
+//             String key = it.next();
+//             Integer value = map.get(key);
+//             System.out.println(key + ": " + value);
+//     }
+// }
+// }
+
+// import java.util.TreeSet;
+
+// public class Collectionspractice{
+//     public static void main(String[] args) {
+//         TreeSet<Integer> set = new TreeSet<>();
+//         set.add(5);
+//         set.add(2);
+//         set.add(8);
+//         set.add(1);
+//         set.add(5);
+//         set.add(3);
+//         System.out.println("Sorted Set: " + set);
+//     }
+// }
+
+import java.util.ArrayList;
+import java.util.Collections;
 
 public class Collectionspractice{
     public static void main(String[] args) {
-        HashMap<String, Integer> map = new HashMap<>();
-        map.put("Math", 90);
-        map.put("Science", 85);
-        map.put("English", 88);
-        System.out.println("Original Map: " + map);
-        Iterator<String> it = map.keySet().iterator();
-        while(it.hasNext()){
-            String key = it.next();
-            Integer value = map.get(key);
-            System.out.println(key + ": " + value);
-    }
-}
+        ArrayList<Integer> list = new ArrayList<>();
+        list.add(10);
+        list.add(20);   
+        list.add (30);
+        list.add(40);
+        list.add(50);
+        System.out.println("Original List: " + list);
+        System.out.println(Collections.binarySearch(list, 30));
+        System.out.println(Collections.binarySearch(list, 25));  
+      }
 }
