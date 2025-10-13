@@ -8,8 +8,7 @@ public class substringprob3 {
               
                 ch = (char) (ch - 'a' + 'A');
                 flag = true;
-            
-        
+            }
+        }
     }
-}
 }
