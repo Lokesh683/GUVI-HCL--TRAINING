@@ -23,6 +23,7 @@ public class MaxElement {
         System.out.println("First max is:"+ firstMax);
         System.out.println("second max is:"+ secondMax);
 
+        sc.close();
     }
     
 }
